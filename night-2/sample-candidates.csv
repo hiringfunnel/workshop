@@ -1,0 +1,37 @@
+id,current_role,target_role,starting_comp,target_comp,location,years_experience,applications_sent,interviews_booked,offers_received,blocker
+1,Backend Software Engineer,Senior Full-Stack Engineer (Java/Spring),100000,158000,Remote,8,1342,21,5,did not perform well in interview
+2,Full-Stack Software Engineer,Full-Stack + AI Engineer,85000,135000,Remote,5,879,3,2,unsure of where to start
+3,.NET Senior Software Engineer,.NET Senior Architect,115000,170000,"Dallas, TX",12,2188,15,1,did not perform well in interview
+4,AI Software Developer,ML Engineer (RAG + agents),110000,175000,Remote,5,531,24,6,didn't apply enough
+5,Full-Stack Developer (healthcare),Healthcare AI Full-Stack Engineer,75000,115000,Remote,5,2650,8,1,unsure of where to start
+6,Senior Software Engineer,Senior Software Engineer (fintech infra),140000,218000,Remote,8,622,65,3,did not perform well in interview
+7,Software Engineer,Founding Software Engineer (Python/TS),95000,155000,Remote,6,622,5,1,didn't apply enough
+8,Salesforce Admin,AI Workflow Engineer (CRM),75000,148000,"Denver, CO",4,2191,50,2,didn't apply enough
+9,Machine Learning Engineer,Senior ML Platform Engineer,90000,137000,Remote,7,3446,66,3,didn't apply enough
+10,Solutions Architect,AI Solutions Architect,75000,140000,Remote,11,630,7,2,didn't apply enough
+11,React Native Developer,AI Mobile Full-Stack Engineer,115000,183000,Remote,6,2063,107,3,unsure of where to start
+12,QA Engineer,AI Test Automation Engineer,140000,201000,Remote,9,3096,165,3,didn't apply enough
+13,Site Reliability Engineer,ML Platform SRE,85000,140000,Remote,6,919,14,1,unsure of where to start
+14,Business Intelligence Analyst,AI Data Engineer,95000,159000,Remote,13,1046,18,1,didn't apply enough
+15,Embedded Systems Engineer,AI Edge Systems Engineer,105000,177000,Remote,12,1812,68,4,did not perform well in interview
+16,Java Developer,Senior AI Java Backend Engineer,85000,149000,"Atlanta, GA",12,2829,114,1,didn't apply enough
+17,IT Support Specialist,AI Integration Engineer,115000,173000,Remote,14,2590,65,5,did not perform well in interview
+18,Full Stack Engineer,Senior AI Full-Stack Engineer,80000,134000,Remote,11,2898,74,3,did not perform well in interview
+19,Mobile iOS Developer,AI Mobile Engineer,120000,170000,Remote,7,2104,25,2,didn't apply enough
+20,Game Developer,AI Game Engineer,95000,141000,Remote,5,300,10,1,unsure of where to start
+21,Data Engineer,AI Data Platform Engineer,115000,165000,"Chicago, IL",4,588,31,5,unsure of where to start
+22,Cloud Engineer,AI Cloud Architect,140000,180000,Remote,8,1722,64,6,unsure of where to start
+23,API Developer,AI Integration Engineer,125000,196000,Remote,11,2208,67,3,unsure of where to start
+24,Backend Developer,Senior AI Backend Engineer,85000,139000,Remote,5,3370,75,3,did not perform well in interview
+25,Analytics Engineer,AI Analytics Lead,80000,148000,Remote,15,961,31,3,unsure of where to start
+26,Node.js Developer,AI Integration Engineer (Node),120000,186000,"Chicago, IL",9,900,38,1,did not perform well in interview
+27,Technical Writer,AI Documentation Engineer,120000,176000,Remote,8,2933,153,3,unsure of where to start
+28,Technical Project Manager,AI Delivery Lead,125000,188000,Remote,6,1756,82,4,did not perform well in interview
+29,Platform Engineer,AI Platform Engineer,90000,143000,Remote,13,3406,175,3,did not perform well in interview
+30,Product Analyst,AI Product Analyst,100000,173000,"Atlanta, GA",7,1118,36,4,did not perform well in interview
+31,Database Administrator,AI Data Infrastructure Engineer,80000,120000,Remote,4,1444,43,3,didn't apply enough
+32,DevOps Engineer,ML Platform Engineer,115000,157000,Remote,9,2131,104,4,unsure of where to start
+33,Scrum Master,AI Program Lead,130000,197000,"Denver, CO",5,1203,10,2,didn't apply enough
+34,Technical Account Manager,AI Technical Account Manager,80000,141000,Remote,7,2276,87,1,did not perform well in interview
+35,Junior React Developer,Full-Stack + AI Engineer,120000,165000,Remote,14,1709,83,2,did not perform well in interview
+36,Data Analyst,AI Analytics Engineer,75000,131000,"Austin, TX",10,3214,147,6,didn't apply enough
