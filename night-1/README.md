@@ -1,6 +1,5 @@
 # Night 1 — Lock In Your Target Job Title
 
-> Tonight your assignment is to pick a specific lane.
 > Your homework before Night 2: find THE specific job title you're going after.
 
 ## Why this matters
@@ -21,7 +20,7 @@ Go to **[hiring.cafe](https://hiring.cafe)** and find ONE specific job title tha
 > [!IMPORTANT]
 > 1. Has **1,500+ open positions** right now
 > 2. Pays in your Night 1 target band (AI Integration Engineer: **$160k–$220k**)
-> 3. Fits your Night 1 Enterprise AI lane
+> 3. Fits an Enterprise AI role you can actually land
 
 ### Titles that typically clear 1,500+
 
@@ -39,7 +38,6 @@ Go to **[hiring.cafe](https://hiring.cafe)** and find ONE specific job title tha
 ```
 🎯 Night 1 homework
 
-Lane: <your Night 1 lane>
 Target job title: <the title you picked>
 Open positions on hiring.cafe: <N>
 Pay range: $<low> – $<high>

@@ -94,7 +94,7 @@ Use the cohort data above to rebuild your own positioning. Three steps:
    one at a time.
 
 The AI runs you through a positioning interview, then produces three
-paste-ready deliverables tuned to your Night 1 lane:
+paste-ready deliverables tuned to your Night 1 target job title:
 
 - **Resume** — new headline, summary, and top-3 bullet rewrites
 - **LinkedIn** — new headline + About section
@@ -129,10 +129,7 @@ After the last question, produce all three deliverables in one message.
 
 ## The questionnaire
 
-1. What was your Night 1 lane? (one of: AI Engineer, Backend Engineer,
-   Cloud Engineer, SRE, DevOps Engineer, Forward Deployed Engineer, or
-   custom)
-2. What specific job title did you pick from hiring.cafe?
+1. What specific job title did you pick from hiring.cafe on Night 1?
 3. What's your current role — company type, title, years in it?
 4. What's your current total comp? What's your target comp?
 5. Paste your current resume top section (headline + summary), or write
@@ -176,7 +173,6 @@ One sentence in the form:
 ```
 Night 2 homework
 
-Lane: <your Night 1 lane>
 Target title: <your Night 1 pick>
 Biggest change: <one sentence>
 <screenshot of the three deliverables>
